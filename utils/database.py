@@ -74,13 +74,6 @@ class DatabaseUtil:
                 connection.close()
 
 
-obj = DatabaseUtil({
-    "host": "localhost",
-    "port": 5432,
-    "user": "postgres",
-    "password": "ANjali2408",
-    "dbname": "postgres"
-})
 
 result = obj.schema_details("public")
 
